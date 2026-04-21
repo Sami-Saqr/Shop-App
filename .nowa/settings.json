@@ -1,0 +1,12 @@
+{
+    "version": "3.7.1",
+    "app": {
+        "name": "shop_app",
+        "bundleId": "com.example.shopapp"
+    },
+    "main": {},
+    "experimental": {
+        "load_packages": true
+    },
+    "permissions": []
+}
